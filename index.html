@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAP Learn &amp; Practice (Preview)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:#f4f6fa;color:#1b2430;line-height:1.5}
+header{background:#1f3357;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 20px}
+.logo{width:0;height:0;border-left:11px solid transparent;border-right:11px solid transparent;border-bottom:20px solid #f3a65f}
+header strong{font-size:16px}
+header small{color:#c3ccdc;font-weight:600;margin-right:10px}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;cursor:pointer}
+nav button{background:transparent;color:#fff;border:1px solid #6d7d9c;border-radius:8px;padding:6px 13px}
+nav button[aria-current=page]{background:#fff;color:#1f3357}
+.tag{margin-left:auto;font-size:13px}
+.note{background:#fff4d6;border-bottom:1px solid #ecd28a;text-align:center;font-size:14px;padding:8px 16px}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:26px;margin-bottom:14px}
+h2{font-size:20px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #dbe1ea;border-radius:10px;padding:22px}
+.card p{margin-bottom:14px}
+.wide{margin-bottom:16px}
+.btn{display:inline-block;background:#1f3357;color:#fff;border:1px solid #1f3357;border-radius:7px;padding:10px 17px;font-weight:700}
+.btn.alt{background:#fff;color:#1f3357}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.pill{display:inline-block;background:#e8eef7;color:#1f3357;border-radius:20px;padding:2px 11px;font-size:13px;font-weight:700}
+.muted{color:#636d7c;font-size:14px}
+.lesson{display:flex;align-items:center;gap:12px;border:1px solid #dbe1ea;border-radius:8px;padding:11px 12px;margin-top:6px}
+.lesson b{width:48px;flex:none;color:#1f3357}
+.lesson span:last-child{margin-left:auto;text-align:right}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:12px}
+select{display:block;width:100%;font:inherit;padding:8px;margin-top:4px;border:1px solid #b9c2d0;border-radius:7px;background:#fff}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #dbe1ea}
+th{background:#f0f3f8}
+section{display:none}
+section.on{display:block}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo" aria-hidden="true"></span>
+  <strong>DAP Learn &amp; Practice</strong>
+  <small>OOW (Unlimited)</small>
+  <nav aria-label="Main">
+    <button type="button" data-page="home">Home</button>
+    <button type="button" data-page="lessons">Lessons</button>
+    <button type="button" data-page="practice">Practice</button>
+    <button type="button" data-page="mock">Mock exams</button>
+    <button type="button" data-page="progress">Progress</button>
+    <button type="button" data-page="flags">My flags</button>
+  </nav>
+  <span class="tag">Preview</span>
+</header>
+<div class="note">Design preview only. Lessons, practice, exams and saved progress are not active.</div>
+
+<main>
+  <section id="home">
+    <h1>Welcome</h1>
+    <div class="grid">
+      <div class="card"><h2>Lessons</h2><p>Study the course section by section.</p><button type="button" class="btn" data-page="lessons">View lessons</button><p class="muted" style="margin-top:14px">58 lessons</p></div>
+      <div class="card"><h2>Mock exam</h2><p>36 questions, 90 minutes, pass mark 27. A different paper every time, built to the DAP pattern: three sections of 12.</p><button type="button" class="btn" data-page="mock">View mock exams</button></div>
+      <div class="card"><h2>Practice</h2><p>Questions by section, outcome, type and level, marked straight away with the reasoning. Or practise your weak areas.</p><button type="button" class="btn alt" data-page="practice">View practice</button></div>
+    </div>
+  </section>
+
+  <section id="lessons">
+    <h1>Lessons</h1>
+    <div class="card wide">
+      <h2>Section 0: The DAP assessment</h2>
+      <div class="lesson"><b>1</b><span>About the assessment</span><span class="muted">3 screens</span></div>
+      <div class="lesson"><b>2</b><span>Question types and marking</span><span class="muted">3 screens</span></div>
+      <div class="lesson"><b>3</b><span>Exam day and the rules</span><span class="muted">4 screens</span></div>
+      <div class="lesson"><b>4</b><span>Invigilation and remote proctoring: do’s and don’ts</span><span class="muted">5 screens</span></div>
+      <div class="lesson"><b>5</b><span>Managing your time</span><span class="muted">2 screens</span></div>
+    </div>
+    <div class="card wide">
+      <h2>Section 1: Following a passage plan</h2>
+      <div class="lesson"><b>1·0</b><span>Start here</span><span class="muted">5 screens</span></div>
+      <div class="lesson"><b>1a</b><span>Executing and monitoring a passage plan</span><span class="muted">49 screens · 75 min</span></div>
+      <div class="lesson"><b>1b</b><span>Specialised areas: TSS and offshore energy installations</span><span class="muted">28 screens · 55 min</span></div>
+      <div class="lesson"><b>1c</b><span>Charted objects suitable for position fixing</span><span class="muted">25 screens · 45 min</span></div>
+      <div class="lesson"><b>1d</b><span>Chart symbols and abbreviations</span><span class="muted">66 screens</span></div>
+      <div class="lesson"><b>1e</b><span>Factors to be considered when making landfall</span><span class="muted">39 screens · 70 min</span></div>
+      <div class="lesson"><b>1·R</b><span>Section 1 review</span><span class="muted">8 screens · 70 min</span></div>
+    </div>
+  </section>
+
+  <section id="practice">
+    <h1>Practice</h1>
+    <div class="grid">
+      <div class="card">
+        <h2>Choose your questions</h2>
+        <label>Section<select><option>All sections</option></select></label>
+        <label>Outcome<select><option>All outcomes</option></select></label>
+        <label>Type<select><option>All types</option></select></label>
+        <label>Level<select><option>All levels</option></select></label>
+        <button type="button" class="btn" disabled>Start practice</button>
+        <p class="muted" style="margin-top:14px">Questions are not included in this preview.</p>
+      </div>
+      <div class="card"><h2>Your weak areas</h2><p>No weak areas yet. They appear after you answer practice questions or sit a mock exam.</p></div>
+    </div>
+  </section>
+
+  <section id="mock">
+    <h1>Mock exams</h1>
+    <div class="card"><h2>Mock exam</h2><p>36 questions, 90 minutes, pass mark 27. Three sections of 12.</p><button type="button" class="btn" disabled>Start a mock exam</button></div>
+  </section>
+
+  <section id="progress">
+    <h1>Your progress</h1>
+    <div class="grid">
+      <div class="card"><h2>Readiness</h2><p><span class="pill">Not enough data yet</span></p><p>Answer at least 30 exam-standard practice questions or sit a mock exam.</p></div>
+      <div class="card"><h2>Time and streak</h2><p>Progress is not recorded in this preview.</p></div>
+    </div>
+    <div class="card wide"><h2>Mock exams</h2><p class="muted">No mock exams yet.</p></div>
+    <div class="card scroll">
+      <h2>Lessons by section</h2>
+      <table>
+        <thead><tr><th>Section</th><th>Lessons</th></tr></thead>
+        <tbody>
+          <tr><td>0. The DAP assessment</td><td>5</td></tr>
+          <tr><td>1. Following a passage plan</td><td>7</td></tr>
+          <tr><td>2. Routeing instructions and guidelines</td><td>4</td></tr>
+          <tr><td>3. Adjust vessel’s course and speed to take account of passage plan requirements</td><td>6</td></tr>
+          <tr><td>4. The Sailings (plane, parallel and mercator)</td><td>3</td></tr>
+          <tr><td>5. Tidal information at standard ports</td><td>6</td></tr>
+          <tr><td>6. Maintaining a Deck Watch in port, at anchor and at sea</td><td>7</td></tr>
+          <tr><td>7. Hydrostatics – Flotation, buoyancy and load lines</td><td>6</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="flags">
+    <h1>My flags</h1>
+    <div class="card"><p class="muted">Not available in this preview.</p></div>
+  </section>
+</main>
+
+<script>
+function show(id){
+  document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===id)});
+  document.querySelectorAll('nav button').forEach(function(b){
+    if(b.dataset.page===id){b.setAttribute('aria-current','page')}else{b.removeAttribute('aria-current')}
+  });
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('[data-page]').forEach(function(b){
+  b.addEventListener('click',function(){show(b.dataset.page)});
+});
+show('home');
+</script>
+</body>
+</html>
