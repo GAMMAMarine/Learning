@@ -1,0 +1,728 @@
+{
+ "section": 0,
+ "version": "v2",
+ "info": true,
+ "title": "The DAP assessment",
+ "source_notes": "Information: examiner briefing and course team (28/10/2026)",
+ "source_bank": "",
+ "lessons": [
+  {
+   "id": "0-about",
+   "code": "1",
+   "outcome": "info",
+   "title": "About the assessment",
+   "screens": [],
+   "info": [
+    {
+     "heading": "What it is",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The MCA OOW (Unlimited) digital assessment (DAP) tests the Navigation, Stability and Operations syllabus of 20/03/2026 on a computer, using the assessment platform run by the assessment body. Every question is marked automatically."
+      },
+      {
+       "kind": "p",
+       "text": "It tests understanding, not memory: you apply what you know to the situation shown, usually with a figure, a table or a screen. A prepared candidate can answer each question in under three minutes."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-01",
+       "src": "figs/S0-01.svg",
+       "caption": "A typical screen layout: the figure on the left, the question on the right, the navigator along the bottom. Illustration only.",
+       "alt": "Illustration of an assessment screen with a chart figure panel on the left, a multiple-choice question on the right, a navigator of 37 positions along the bottom and the time remaining at the top right.",
+       "max_width": 760,
+       "added": true
+      }
+     ]
+    },
+    {
+     "heading": "The paper at a glance",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-02",
+       "src": "figs/S0-02.svg",
+       "caption": "36 questions, 90 minutes, 27 marks to pass.",
+       "alt": "Three tiles: 36 questions, 90 minutes, 27 to pass (75%), and a row of 36 squares in three groups of 12 with 27 shaded to show the marks needed.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [],
+       "rows": [
+        [
+         "Questions",
+         "36, each worth 1 mark. There are no 2-mark questions."
+        ],
+        [
+         "Time",
+         "90 minutes. The time remaining is shown on screen."
+        ],
+        [
+         "Pass mark",
+         "27 out of 36 (75%)."
+        ],
+        [
+         "Sections",
+         "Three sections of 12: Section 1 before the vessel sails; Section 2 during the voyage; Section 3 arrival in port."
+        ],
+        [
+         "Coverage",
+         "All syllabus outcomes are sampled. The mix differs from paper to paper; the assessment body and MCA select the questions from a confidential bank."
+        ],
+        [
+         "Scoring",
+         "Each question scores 1 or 0. There are no half marks."
+        ],
+        [
+         "Marking",
+         "Automatic. A verifier also checks every drag-and-drop answer by hand and spot-checks the rest."
+        ],
+        [
+         "Results",
+         "Issued a few days after the assessment."
+        ],
+        [
+         "Resits",
+         "Allowed."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "The three sections of the paper",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The 36 questions follow a voyage. Each section holds 12 questions drawn from across the syllabus, so a stability or a navigation question can appear in any of them."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-03",
+       "src": "figs/S0-03.svg",
+       "caption": "The three sections of 12 questions follow a voyage from departure to arrival.",
+       "alt": "A ship track from a departure port to an arrival port passing through Section 1 before the vessel sails, Section 2 during the voyage and Section 3 arrival in port.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "Paper section",
+        "Questions",
+        "Typical content"
+       ],
+       "rows": [
+        [
+         "1 Before the vessel sails",
+         "1–12",
+         "Passage planning, chart and ENC symbols, compass errors, loading condition, port and cargo watch"
+        ],
+        [
+         "2 During the voyage",
+         "13–24",
+         "Monitoring the passage, traffic separation schemes, ETA, deck watch at sea, stability on passage"
+        ],
+        [
+         "3 Arrival in port",
+         "25–36",
+         "Landfall, tides and under-keel clearance, anchoring, arrival draught, port operations"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0-types",
+   "code": "2",
+   "outcome": "info",
+   "title": "Question types and marking",
+   "screens": [],
+   "info": [
+    {
+     "heading": "The nine question types",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-04",
+       "src": "figs/S0-04.svg",
+       "caption": "The nine question types, each answered by selecting, dragging or clicking.",
+       "alt": "Nine cards showing small diagrams of multiple choice, multiple response, True/False set, matching, inline choice, inline gap match, drag and drop, graphic gap match and hotspot questions.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "Type",
+        "What you do",
+        "How it is marked"
+       ],
+       "rows": [
+        [
+         "Multiple choice",
+         "Select one alternative.",
+         "1 mark for the correct alternative."
+        ],
+        [
+         "Multiple response",
+         "Select one or more alternatives. About a quarter of the paper.",
+         "All correct alternatives and no wrong one, or 0."
+        ],
+        [
+         "True/False set",
+         "Mark each of several statements True or False. Never a single statement; rare.",
+         "Every statement right, or 0."
+        ],
+        [
+         "Matching",
+         "Select one column in each row of a grid.",
+         "Every row right, or 0."
+        ],
+        [
+         "Inline choice (drop-down)",
+         "Select one option in each drop-down list in a sentence.",
+         "Every gap right, or 0."
+        ],
+        [
+         "Inline gap match",
+         "Drag a word or phrase into each gap. Some tokens are spare.",
+         "Every gap right, or 0."
+        ],
+        [
+         "Drag and drop",
+         "Drag objects onto numbered positions, for example B, G and M on a ship section.",
+         "Every position right, or 0; checked by hand."
+        ],
+        [
+         "Graphic gap match",
+         "Drag labels onto numbered boxes on a figure.",
+         "Every box right, or 0."
+        ],
+        [
+         "Hotspot",
+         "Click the correct object in a figure.",
+         "The correct object, or 0."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "How the options are written",
+     "blocks": [
+      {
+       "kind": "list",
+       "items": [
+        "Most questions have 4 to 7 options, never more than 8.",
+        "Most questions include \"None of the given options\". Occasionally it is the correct answer.",
+        "Wrong options are built from real mistakes: the wrong sign, the wrong density direction, a calculator slip.",
+        "Each question gives the data you need, stated directly, with the formula supplied where one is needed.",
+        "Every abbreviation is written out the first time it is used, apart from very basic ones."
+       ]
+      },
+      {
+       "kind": "callout",
+       "style": "exam",
+       "title": "All-or-nothing",
+       "text": "In multiple response and every multi-part type, one wrong or missing part loses the whole mark. Judge each option on its own."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-05",
+       "src": "figs/S0-05.svg",
+       "caption": "One wrong or missing option loses the whole mark.",
+       "alt": "Table of options A to E with A, C and D correct. Candidate 1 selects A, C and D and scores 1 mark; candidate 2 misses D and scores 0; candidate 3 also selects E and scores 0.",
+       "max_width": 760,
+       "added": true
+      }
+     ]
+    },
+    {
+     "heading": "What the platform does not do",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "There is no drawing tool, no GZ-curve plotting, no radar plotting and no typing of answers (no text or maths entry). Everything is answered by selecting, dragging or clicking."
+      },
+      {
+       "kind": "p",
+       "text": "Figures appear in a panel on the left of the screen and can be enlarged and zoomed."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-06",
+       "src": "figs/S0-06.svg",
+       "caption": "Everything is answered by selecting, dragging or clicking.",
+       "alt": "Two panels: you answer by selecting, dragging and clicking; there is no drawing tool on screen, no GZ-curve or radar plotting, no typing of answers and no answer checking in the formal exam.",
+       "max_width": 760,
+       "added": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0-day",
+   "code": "3",
+   "outcome": "info",
+   "title": "Exam day and the rules",
+   "screens": [],
+   "info": [
+    {
+     "heading": "Where and how you sit it",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-07",
+       "src": "figs/S0-07.svg",
+       "caption": "In a college room with an invigilator, or at home with a remote proctor: the same assessment.",
+       "alt": "Left: a college room with rows of computers and an invigilator. Right: a candidate at home at a laptop, linked to a remote proctor. Below: same paper, timer, question types and marking.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "",
+        "In a college room",
+        "At home, remotely proctored"
+       ],
+       "rows": [
+        [
+         "Computer",
+         "A college computer",
+         "Your own laptop or desktop computer with a webcam and microphone"
+        ],
+        [
+         "Supervision",
+         "An invigilator in the room",
+         "A remote proctor watching through your webcam and microphone, with the session monitored"
+        ],
+        [
+         "Log-in details",
+         "From the assessment body through the college, on a login sheet",
+         "From the assessment body through the college, as your joining instructions say"
+        ],
+        [
+         "Integrity software",
+         "Already on the college computer",
+         "You install it and run the system check before the day"
+        ]
+       ]
+      },
+      {
+       "kind": "list",
+       "items": [
+        "The username is an anonymised 15 to 20 character ID. After log-in the screen shows your name for you to confirm.",
+        "The paper, the timer, the question types and the marking are the same either way."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "The sequence on the day",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-08",
+       "src": "figs/S0-08.svg",
+       "caption": "The sequence on the day.",
+       "alt": "Seven steps: integrity check, log in, confirm your name, wait 5 to 10 minutes, start the 90-minute timer, the declaration at position 1 then questions 1 to 36, and answers accepted automatically at 90 minutes.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "list",
+       "ordered": true,
+       "items": [
+        "The integrity software checks the computer: no other program or screen may be open.",
+        "You log in with the details on your sheet.",
+        "The screen shows your name. Confirm that it is yours.",
+        "Allow 5 to 10 minutes for everyone to log in.",
+        "The invigilator (or, at home, the remote proctor) tells you to start. The 90-minute timer starts and stays on screen.",
+        "Position 1 is the MCA candidate declaration: you confirm you are working alone, with no help, and accept the MCA conditions. Questions 1 to 36 follow.",
+        "At 90 minutes everything you have entered is accepted automatically. There is no save step."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What you may and may not have",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-09",
+       "src": "figs/S0-09.svg",
+       "caption": "What you may and may not have.",
+       "alt": "Allowed: a non-programmable calculator, a ruler and scrap paper or the login sheet. Not allowed: a programmable calculator, a phone at your desk, a smart watch, notes or books, other programs or screens, and help from anyone.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "Allowed",
+        "Not allowed"
+       ],
+       "rows": [
+        [
+         "Your own non-programmable calculator",
+         "A programmable calculator"
+        ],
+        [
+         "A ruler",
+         "A mobile phone at your desk (put it aside, switched to silent)"
+        ],
+        [
+         "Scrap paper, and the login sheet as scrap paper (in a college room, all handed back at the end)",
+         "A smart watch"
+        ],
+        [
+         "",
+         "Notes, books or printed material"
+        ],
+        [
+         "",
+         "Any other program, website or screen on the computer"
+        ],
+        [
+         "",
+         "Help from anyone else"
+        ]
+       ]
+      },
+      {
+       "kind": "callout",
+       "style": "warning",
+       "title": "Mobile phones",
+       "text": "A phone that rings during the assessment may lead to disqualification. In a college room, many candidates leave theirs at home; at home, put it out of reach, switched to silent."
+      }
+     ]
+    },
+    {
+     "heading": "The screen",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The navigator at the bottom of the screen shows the declaration and questions 1 to 36 (37 positions). It marks the questions you have answered and those you have flagged; you can move to any question at any time. The formal assessment does not show you which answers were right."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-10",
+       "src": "figs/S0-10.svg",
+       "caption": "The navigator: the declaration (D) and questions 1 to 36. Illustration only.",
+       "alt": "A row of 37 boxes, D (the declaration, position 1) then questions 1 to 36, grouped into three sections, with answered boxes shaded, two flagged with a dot, question 9 not answered and question 15 outlined as the one on screen.",
+       "max_width": 900,
+       "added": true
+      },
+      {
+       "kind": "p",
+       "text": "The official practice demo (11 general, non-maritime questions) reproduces the exam screen and does let you check answers. Use it to learn the screen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0-invig",
+   "code": "4",
+   "outcome": "info",
+   "title": "Invigilation and remote proctoring: do’s and don’ts",
+   "screens": [],
+   "info": [
+    {
+     "heading": "How the assessment is supervised",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "In a college room an invigilator is in the room, starts the assessment and supervises it. At home a remote proctor supervises you through your webcam and microphone, and the session is monitored and may be recorded. In both cases integrity software checks the computer before you log in and blocks other programs."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-11",
+       "src": "figs/S0-11.svg",
+       "caption": "Integrity software checks the computer, then an invigilator or a remote proctor supervises.",
+       "alt": "A laptop with a tick for the integrity check, leading to two boxes: an invigilator in a college room, and a remote proctor watching through the webcam and microphone at home.",
+       "max_width": 760,
+       "added": true
+      }
+     ]
+    },
+    {
+     "heading": "In a college room: do and do not",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-12",
+       "src": "figs/S0-12.svg",
+       "caption": "In a college room: only the non-programmable calculator, ruler and scrap paper on the desk.",
+       "alt": "A desk seen from above with a screen, keyboard, mouse, non-programmable calculator, ruler and scrap paper ticked; beside it a phone, a smart watch and notes crossed out.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "Do",
+        "Do not"
+       ],
+       "rows": [
+        [
+         "Arrive in time for the 5 to 10 minute log-in.",
+         "Keep your phone at your desk; switch it to silent and put it where you are told."
+        ],
+        [
+         "Bring your own non-programmable calculator (with a good battery) and a ruler.",
+         "Wear or bring a smart watch to your desk."
+        ],
+        [
+         "Close everything and let the integrity software check the computer.",
+         "Open any other program, browser tab or screen."
+        ],
+        [
+         "Check that the name shown after log-in is yours; tell the invigilator at once if it is not.",
+         "Bring notes, books or written material."
+        ],
+        [
+         "Read and accept the candidate declaration honestly.",
+         "Talk to, look at the work of, or help another candidate."
+        ],
+        [
+         "Do your working on the scrap paper and hand all of it back.",
+         "Use anyone else’s login or let anyone use yours."
+        ],
+        [
+         "Raise your hand for the invigilator if anything on screen goes wrong.",
+         "Take the login sheet, scrap paper or any working out of the room."
+        ],
+        [
+         "Watch the timer and answer every question.",
+         "Copy, photograph or record any question; the question bank is confidential."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "At home with remote proctoring: before the day",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-13",
+       "src": "figs/S0-13.svg",
+       "caption": "At home: get ready before the day.",
+       "alt": "Six ticked tiles: read your joining instructions, install the software and run the system check, test the webcam and microphone, stable internet with a cable, a quiet private room, and the photo ID named in your instructions. Not on a tablet or phone.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "Do",
+        "Do not"
+       ],
+       "rows": [
+        [
+         "Read your joining instructions from the assessment body or the college in full.",
+         "Leave the set-up until the morning of the assessment."
+        ],
+        [
+         "Install the integrity software and run the system check on the computer you will use, well before the day.",
+         "Use a tablet or phone to sit the assessment."
+        ],
+        [
+         "Check that your webcam and microphone work and that the software is allowed to use them.",
+         "Use a work computer whose security settings may block the software, unless you have tested it."
+        ],
+        [
+         "Make sure your internet connection is stable; use a cable connection if you can.",
+         "Rely on a weak Wi-Fi signal or a mobile hotspot shared with others."
+        ],
+        [
+         "Choose a quiet, private room where you can be alone for the whole 90 minutes, and tell the people at home.",
+         "Choose a room where people may walk in or talk."
+        ],
+        [
+         "Have the photo ID named in your joining instructions ready.",
+         "Assume any ID will do."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "At home with remote proctoring: on the day",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-14",
+       "src": "figs/S0-14.svg",
+       "caption": "At home on the day: light in front, face in view, desk clear, computer plugged in.",
+       "alt": "Side view of a candidate at a desk facing a laptop webcam, a lamp in front of the candidate, a crossed-out window behind, the laptop plugged in, and a checklist of what to have and not to have.",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "Do",
+        "Do not"
+       ],
+       "rows": [
+        [
+         "Log in early; the checks take longer at home than in a college room.",
+         "Start late or rush the identity and room checks."
+        ],
+        [
+         "Plug the computer into power and turn off sleep mode and updates.",
+         "Run on battery alone."
+        ],
+        [
+         "Close every other program, and disconnect any second monitor.",
+         "Open any other program, browser tab or screen, or use a second monitor."
+        ],
+        [
+         "Clear the desk: only your non-programmable calculator, ruler and scrap paper.",
+         "Keep notes, books, printed material or a programmable calculator in the room within reach."
+        ],
+        [
+         "Sit facing the webcam in good light, with no bright window or lamp behind you, and keep your face in view.",
+         "Leave the camera view, cover your face or turn away for long."
+        ],
+        [
+         "Show your ID and scan the room and desk with the webcam when asked.",
+         "Wear headphones, earphones or a smart watch."
+        ],
+        [
+         "Show your scrap paper to the camera if asked, and destroy it as your instructions say.",
+         "Read the questions aloud, talk to anyone or let anyone into the room."
+        ],
+        [
+         "Put your phone out of reach, switched to silent, unless your instructions say to keep it for the proctor to call you.",
+         "Use your phone, or any other device, during the assessment."
+        ],
+        [
+         "If the connection drops or the computer fails, reconnect at once and follow your instructions for contacting the assessment body or the college.",
+         "Copy, photograph, screenshot or record any question; the question bank is confidential."
+        ]
+       ]
+      },
+      {
+       "kind": "callout",
+       "style": "note",
+       "title": "Check your own instructions",
+       "text": "The rules on equipment are the MCA rules and apply at home as in a college room. The set-up details here (ID, room scan, phone, what to do with scrap paper and a dropped connection) are standard remote-proctoring practice. Your joining instructions from the assessment body or the college take priority wherever they differ."
+      }
+     ]
+    },
+    {
+     "heading": "What can end your attempt",
+     "blocks": [
+      {
+       "kind": "callout",
+       "style": "warning",
+       "title": "In either setting",
+       "text": "A ringing phone can lead to disqualification. Any breach of the declaration you accept at position 1 (help from another person, notes, other programs or devices) puts your result at risk. At home, another person in the room, a voice off camera or leaving the camera view can be flagged by the proctor as a breach."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-15",
+       "src": "figs/S0-15.svg",
+       "caption": "What can end your attempt.",
+       "alt": "Five red cards: a ringing phone, help from anyone or, at home, another person in the room, notes or devices, other programs or a second screen, and leaving the camera view or a voice off camera.",
+       "max_width": 760,
+       "added": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0-time",
+   "code": "5",
+   "outcome": "info",
+   "title": "Managing your time",
+   "screens": [],
+   "info": [
+    {
+     "heading": "Your pace",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "90 minutes ÷ 36 questions = 2½ minutes a question on average. The examiners aim for a prepared candidate to answer in about 2 minutes 40 seconds: about 1 minute to read, 30 seconds to think and 1 minute to calculate."
+      },
+      {
+       "kind": "p",
+       "text": "Some questions are quick (reading a spring tide from a moon symbol takes well under 2 minutes); calculations take longer. Candidates who passed finished 2 to 5 minutes early."
+      },
+      {
+       "kind": "figure",
+       "id": "S0-16",
+       "src": "figs/S0-16.svg",
+       "caption": "About 1 minute to read, 30 seconds to think and 1 minute to calculate; quick questions take less.",
+       "alt": "Bar chart on a 0 to 3 minute scale: a calculation question split into read about 1 minute, think about 30 seconds and calculate about 1 minute; a quick reading question well under 2 minutes; a dashed line at the 2½ minute average.",
+       "max_width": 760,
+       "added": true
+      }
+     ]
+    },
+    {
+     "heading": "Checkpoints and flags",
+     "blocks": [
+      {
+       "kind": "figure",
+       "id": "S0-17",
+       "src": "figs/S0-17.svg",
+       "caption": "Suggested checkpoints: question 12 by 30 minutes, question 24 by 60 minutes, question 36 by 85 to 88 minutes.",
+       "alt": "A 0 to 90 minute timeline divided into the three sections, with markers at 30 minutes (question 12), 60 minutes (question 24) and 85 to 88 minutes (question 36, then check).",
+       "max_width": 760,
+       "added": true
+      },
+      {
+       "kind": "table",
+       "header": [
+        "By",
+        "Aim to be at"
+       ],
+       "rows": [
+        [
+         "30 minutes",
+         "Question 12 (end of Section 1)"
+        ],
+        [
+         "60 minutes",
+         "Question 24 (end of Section 2)"
+        ],
+        [
+         "85 to 88 minutes",
+         "Question 36, with a few minutes to check"
+        ]
+       ]
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Answer every question as you reach it, even if you are not sure. An unanswered question scores 0.",
+        "Flag only the few you want to revisit. Candidates who flagged many questions ran out of time to return to them.",
+        "Use the navigator at the end to find any question not marked as answered."
+       ]
+      },
+      {
+       "kind": "callout",
+       "style": "note",
+       "title": "Pacing advice",
+       "text": "The checkpoints are suggested pacing for the 90-minute paper, not an MCA rule."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": [],
+ "bank": []
+}
